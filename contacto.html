@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 100%;
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #ffffff;
+      border: 2px solid #b30000;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #b30000;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .captcha {
+      margin-bottom: 15px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #b30000;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #800000;
+    }
+  </style>
+</head>
+<body>
+     <header>
+        <h1>Sabores de Corea del Sur</h1>
+        <nav>
+            <ul>
+                <li><a href="https://www.cibertronica.com">Inicio</a></li>
+                <li><a href="https://www.cibertronica.com/gastronomia.html">Gastronomía</a></li>
+                <li><a href="https://www.cibertronica.com/contacto.html">Contacto</a></li>
+                <li><a href="#">Sobre Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="intro">
+        <p>
+            Para Nosotros es muy importante estar en contacto con nuestros visitantes, por esto, si quieres mayor información, llena el formulario que encuentras a continuación y nos pondremos en contacto contigo a la mayor brevedad. 
+           
+        </p>
+    </section>
+  <div class="container">
+    <h2>Formulario de Contacto</h2>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono" required>
+
+      <label for="ciudad">Ciudad:</label>
+      <input type="text" id="ciudad" name="ciudad" required>
+
+      <div class="captcha">
+        <label for="captcha">Escriba el resultado de 3 + 4:</label>
+        <input type="text" id="captcha" name="captcha" required>
+      </div>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>

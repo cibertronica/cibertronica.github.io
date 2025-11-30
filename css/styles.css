@@ -1,0 +1,343 @@
+/* ======= ESTILOS GENERALES ======= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  background-image: url('../imagenes/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 0;
+  margin: 0;
+}
+
+/* ======= CABECERA ======= */
+header {
+  background-color: #FF8D73;
+  color: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  font-size: 1.4em;
+  color: #000000;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+nav ul li {
+  margin-left: 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #0000ff;
+}
+
+/* ======= CONTENIDO PRINCIPAL ======= */
+main {
+  padding-top: 100px;
+  text-align: center;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: visible; /* 
+  overflow-y: visible; /* 
+}
+
+/* ======= INTRODUCCIÓN ======= */
+.intro {
+  margin-top: 120px; 
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+  font-size: 18px;
+  color: #FFFFFF;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* ======= SECCIÓN DE PLATOS ======= */
+.platos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 0 16px 60px; 
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.plato {
+  width: 100%;
+  max-width: 420px;   
+  margin: 0 auto;    
+  border: 2px solid #8b0000;
+  border-radius: 10px;
+  background-color: rgba(255,255,255,0.08); 
+  overflow: visible;  
+  box-sizing: border-box;
+}
+
+.plato img {
+  display: block;     
+  width: 100%;        
+  height: auto;       
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  object-fit: contain; 
+}
+
+.plato-texto {
+  padding: 12px 14px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.plato-texto h3 {
+  color: #ffff00;
+  margin: 6px 0 8px;
+  font-size: 1.4rem;
+}
+
+.plato-texto p {
+  color: #ffffff;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.plato, .plato * {
+  position: static !important;
+}
+
+/* ======= PIE DE PÁGINA ======= */
+footer {
+  background-color: #FF8D73;
+  color: #000000;
+  text-align: center;
+  padding: 15px;
+  width: 100%;
+  position: relative;
+}
+
+/* ======= MEDIA QUERIES ======= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    justify-content: center;
+  }
+
+  nav ul li {
+    margin: 10px;
+  }
+
+  .intro {
+    font-size: 16px;
+    margin-top: 130px; 
+  }
+
+  .plato {
+    width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  header h1 {
+    font-size: 1.1em;
+    text-align: center;
+    width: 100%;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 6px 0;
+  }
+
+  .intro {
+    padding: 0 15px;
+    font-size: 15px;
+    margin-top: 140px; 
+  }
+
+  .platos {
+    padding: 0 10px 40px;
+    gap: 15px;
+  }
+
+  .plato {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .plato img {
+    max-width: 100%;
+  }
+}
+/* ======= DISEÑO PARA PANTALLAS GRANDES ======= */
+
+
+@media (min-width: 992px) {
+  .platos {
+    display: grid;                       
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 40px;                           
+    justify-items: center;                 
+    padding: 40px 60px;                  
+  }
+
+  .plato {
+    max-width: 450px;                     
+  }
+
+  .plato-texto p {
+    font-size: 1.05rem;                   
+  }
+}
+/* Submenú oculto inicialmente */
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #8b0000;
+  padding: 10px;
+  list-style: none;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+.submenu li {
+  padding: 5px 10px;
+}
+
+.submenu li a {
+  color: #ffff00;
+  text-decoration: none;
+  display: block;
+}
+
+.submenu li a:hover {
+  background-color: #0000ff;
+  color: white;
+}
+
+/* Asegura que los items principales soporten submenu */
+.menu-item {
+  position: relative;
+}
+.bienvenida {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 15px 0;
+}
+/* Estilo del menú principal */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* Ocultar el submenu inicialmente */
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  padding: 10px;
+  border: 1px solid #ddd;
+  list-style: none;
+  z-index: 10;
+}
+
+.submenu li {
+  margin: 5px 0;
+}
+
+/* Estilo para que el cursor cambie */
+.menu-item > a {
+  cursor: pointer;
+}
+/* Slider */
+.slider {
+  position: relative;
+  max-width: 600px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+}
+
+.slides img.active {
+  display: block;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+
+
